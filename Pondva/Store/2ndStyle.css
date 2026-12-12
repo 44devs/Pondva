@@ -1,0 +1,9 @@
+/* The Css has been Made smaller by AI to support low end devices. */
+#chargerModal .modal-media{background:#f6f6f7}
+#chargerModal .modal-media .layer{position:relative;inset:auto;opacity:1;height:auto;max-height:100%}
+#chargerModal .modal-panel{grid-template-columns:1fr 1fr;align-items:center}
+.cat-card{display:flex;justify-content:space-between;align-items:center}
+.cat-text{display:flex;flex-direction:column;gap:4px;flex:1}
+.cat-icon{width:48px;height:48px;object-fit:contain;margin-left:16px;opacity:0.9;transition:transform 0.25s cubic-bezier(0.22,0.8,0.24,1)}
+.cat-card:hover .cat-icon{transform:scale(1.1) rotate(4deg)}
+@media (max-width:760px){#chargerModal .modal-panel{grid-template-columns:1fr}}

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pondva – Store</title>
+<link rel="icon" type="image/png" href="../Textures/Icons/PondvaIcon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kenia:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="2ndStyle.css">
+</head>
+<body>
+<header class="bar" id="bar">
+  <a class="brand" href="../Main/index.html">Pondva</a>
+  <nav class="links" id="links">
+    <a href="../Main/index.html">Home</a>
+    <a href="index.html">Store</a>
+    <a href="../Main/index.html#software">Software</a>
+    <a href="../Info/index.html">Info</a>
+  </nav>
+  <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="links">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<main class="store-main">
+  <nav class="breadcrumb" id="breadcrumb" aria-label="Breadcrumb"></nav>
+  <div class="cat-views" id="catViews">
+    <section class="cat-view" data-view="electronics">
+      <h1>Electronics</h1>
+      <p class="sub">Browse categories</p>
+      <div class="grid">
+        <a class="card cat-card" href="#phones">
+          <div class="cat-text">
+            <h3>Phones</h3>
+            <p>Devices and phone accessories</p>
+          </div>
+          <img class="cat-icon" src="../Textures/Icons/PhoneIcon.png" alt="Phones Icon">
+        </a>
+        <a class="card cat-card" href="#chargers">
+          <div class="cat-text">
+            <h3>Chargers</h3>
+            <p>Cables and power adapters</p>
+          </div>
+          <img class="cat-icon" src="../Textures/Icons/ChargerIcon.png" alt="Chargers Icon">
+        </a>
+      </div>
+    </section>
+    <section class="cat-view" data-view="phones">
+      <h1>Phones</h1>
+      <p class="sub">Browse phone models</p>
+      <div class="grid">
+        <a class="card cat-card" href="#iphone11">
+          <h3>Iphone 11</h3>
+          <p>Cases, cables, and add-ons</p>
+        </a>
+      </div>
+    </section>
+    <section class="cat-view" data-view="iphone11">
+      <h1>Iphone 11</h1>
+      <p class="sub">Browse sections</p>
+      <div class="grid">
+        <a class="card cat-card" href="#addons">
+          <h3>Add-ons</h3>
+          <p>Cases and accessories</p>
+        </a>
+      </div>
+    </section>
+    <section class="cat-view" data-view="addons">
+      <h1>Add-ons</h1>
+      <p class="sub">Cases and accessories</p>
+      <div class="grid">
+        <article class="card product-card" id="caseCard" tabindex="0" role="button" aria-label="View Iphone 11 Case">
+          <div class="product-thumb">
+            <img src="../Textures/IphoneCase11/Black.png" alt="Iphone 11 Case Black">
+          </div>
+          <h3>Iphone 11 Case</h3>
+          <p class="product-note">Tap to view colors</p>
+        </article>
+      </div>
+    </section>
+    <section class="cat-view" data-view="chargers">
+      <h1>Chargers</h1>
+      <p class="sub">Cables and power adapters</p>
+      <div class="grid">
+        <article class="card product-card" id="chargerCard" tabindex="0" role="button" aria-label="View ProSmart Charging Cable">
+          <div class="product-thumb">
+            <img src="../Textures/Chargers/ChargerPSW.png" alt="ProSmart 240W Charging Cable">
+          </div>
+          <h3>ProSmart 240W Charging Cable</h3>
+          <p class="product-note">Tap to view details</p>
+        </article>
+      </div>
+    </section>
+  </div>
+</main>
+<footer>
+  <span>Pondva</span>
+  <span>2026</span>
+</footer>
+<div class="modal" id="productModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <div class="modal-media">
+      <img class="layer a" id="imgA" src="../Textures/IphoneCase11/Black.png" alt="Iphone 11 Case Black">
+      <img class="layer b" id="imgB" alt="">
+    </div>
+    <div class="modal-info">
+      <p class="modal-crumb">Electronics › Phones › Iphone 11 › Add-ons › Case</p>
+      <h2 id="modalTitle">Iphone 11 Case</h2>
+      <p class="modal-status" id="modalStatus">Only 4 Left!</p>
+      <div class="price-row modal-price-row">
+        <span class="price">10€</span>
+        <span class="old-price">15€</span>
+        <span class="free-shipping">[Free Shipping]</span>
+      </div>
+      <div class="swatches" id="swatches"></div>
+      <button class="btn primary modal-buy" id="modalBuy" type="button">Purchase</button>
+    </div>
+  </div>
+</div>
+<div class="modal" id="chargerModal" aria-hidden="true">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="chargerTitle">
+    <button class="modal-close" type="button" data-close aria-label="Close">×</button>
+    <div class="modal-media">
+      <img class="layer a" src="../Textures/Chargers/ChargerPSW.png" alt="ProSmart 240W Charging Cable">
+    </div>
+    <div class="modal-info">
+      <p class="modal-crumb">Electronics › Chargers</p>
+      <h2 id="chargerTitle">ProSmart 240W Charging Cable</h2>
+      <p class="modal-status in-stock">In Stock</p>
+      <div class="price-row modal-price-row">
+        <span class="price">19€</span>
+        <span class="free-shipping">[Free Shipping]</span>
+      </div>
+      <button class="btn primary modal-buy" id="chargerBuy" type="button">Purchase</button>
+    </div>
+  </div>
+</div>
+<script src="script.js"></script>
+<script src="2ndScript.js"></script>
+</body>
+</html>
